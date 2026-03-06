@@ -1,0 +1,12 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-title {
+  color: var(--main-text-color);
+  font-size: 38px;
+  margin-bottom: 30px;
+}

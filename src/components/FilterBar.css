@@ -1,0 +1,31 @@
+.filter-bar {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+.filter.search-bar {
+    padding-right: 100px;
+    border-radius: 5px;
+    border-style: solid;
+    outline: none;
+    width: 400px;
+    height: 40px;
+    font-size: large;
+}
+
+.filter {
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: var(--label-gray);
+    font-size: large;
+}
+
+.filter.status-filter, .filter.type-filter {
+    width: 12rem;   
+}
+
+.filter:focus {
+    border-color: var(--main-accent-color);
+}

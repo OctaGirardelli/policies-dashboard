@@ -1,0 +1,27 @@
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    padding: 4px 10px;
+    border-radius: 6px;
+    width: 100px;
+}
+
+.stat-total {
+    background-color:#b0c0e3;
+    color: var(--main-accent-color);
+}
+
+.stat-active {
+    background-color: #dcfce7;
+    color: #105d2e;
+}
+
+.stat-expired {
+    background-color: #d79f9f;
+    color: #a10e0e;
+}

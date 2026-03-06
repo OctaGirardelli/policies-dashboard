@@ -1,0 +1,45 @@
+.policy-card {
+    background-color: white;
+    border-radius: 10px;
+    width: 400px;
+    display: flex;
+    padding: 24px;
+}
+
+.policy-card-data {
+    margin: auto;
+}
+
+.policy-card p {
+    color: var(--main-text-color);
+    font-size:18px;
+}
+
+.expand-btn {
+    background-color: var(--main-accent-color);
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+
+    width: 40px;
+    height: 40px;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.expand-btn:hover {
+    background-color: var(--main-accent-hover-color);
+    transform: scale(1.1);
+}
+
+.caret {
+    width: 35px;
+    opacity: 0.85;
+    transition: transform 0.25s;
+}
+
+.caret.expanded {
+    transform: rotate(180deg);
+}

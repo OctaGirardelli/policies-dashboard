@@ -1,0 +1,31 @@
+*{
+  --main-accent-color: #2563EB;
+  --main-accent-hover-color:#044eee;
+  --background-color: #F1F0EF;
+  --main-text-color: #2c2c2c;
+}
+
+:root {
+  font-family: system-ui, sans-serif, Avenir, Helvetica, Arial;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--background-color);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: flex-start;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-y: scroll;
+}
+
+

@@ -1,0 +1,17 @@
+.policy-list-overlay {
+    padding: 10px;
+}
+
+.policy-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.no-results {
+    color: var(--main-text-color);
+    font-size: 18px;
+    padding: 40px;
+}
